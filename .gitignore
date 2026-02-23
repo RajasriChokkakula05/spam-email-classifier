@@ -1,0 +1,12 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore model files
+*.pkl
+
+# Ignore environment files
+.env
+
+# Ignore system files
+.DS_Store
